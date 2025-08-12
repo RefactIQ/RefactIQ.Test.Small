@@ -1,0 +1,6 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Fake solution for audit testing only.
+Project("{FAKE-GUID}") = "RefactIQ.Test.Small", "src/RefactIQ.Test.Small/RefactIQ.Test.Small.csproj", "{FAKE-PROJ-GUID}"
+EndProject
+Global
+EndGlobal
